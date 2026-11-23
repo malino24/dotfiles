@@ -46,6 +46,11 @@
 ;; Font
 (add-to-list 'default-frame-alist '(font . "JetBrainsMono Nerd Font-18"))
 
+;; c-mode
+(add-hook 'c-mode-hook (lambda()
+                        (c-set-style "bsd")
+                        (setq c-basic-offset 4)))
+
 ;; dired
 (use-package nerd-icons-dired)
 (add-hook 'dired-mode-hook #'nerd-icons-dired-mode)
