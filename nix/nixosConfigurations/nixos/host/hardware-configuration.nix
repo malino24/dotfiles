@@ -4,28 +4,53 @@
 { config, lib, pkgs, modulesPath, ... }:
 
 {
-  imports = [ ];
+  imports =
+    [ (modulesPath + "/installer/scan/not-detected.nix")
+    ];
 
-  boot.initrd.availableKernelModules = [ "ata_piix" "ohci_pci" "ehci_pci" "ahci" "sd_mod" "sr_mod" ];
-  boot.initrd.kernelModules = [ "vmwgfx" ];
-  boot.kernelModules = [ ];
+  boot.initrd.availableKernelModules = [ "nvme" "xhci_pci" "ahci" "usb_storage" "usbhid" "uas" "sd_mod" ];
+  boot.initrd.kernelModules = [ ];
+  boot.kernelModules = [ "kvm-amd" ];
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/disk/by-uuid/2c1e2d73-4da2-4dee-baad-163572d62da4";
+    { device = "/dev/disk/by-uuid/7b786028-0701-4a29-8577-9a116d9fc791";
       fsType = "ext4";
     };
 
   fileSystems."/boot" =
-    { device = "/dev/disk/by-uuid/CFBC-D358";
+    { device = "/dev/disk/by-uuid/B59C-D56D";
       fsType = "vfat";
       options = [ "fmask=0077" "dmask=0077" ];
     };
 
-  swapDevices =
-    [ { device = "/dev/disk/by-uuid/6c0e7915-b160-4a6c-b6a3-0f2c871184b2"; }
-    ];
+  fileSystems."/home" =
+    { device = "/dev/disk/by-uuid/0e4d43b1-24a1-413c-aef9-881b557f3060";
+      fsType = "ext4";
+    };
+
+  fileSystems."/mnt/NVME_1" =
+    { device = "/dev/disk/by-uuid/FE42ADAC42AD6A5B";
+      fsType = "ntfs3";
+    };
+
+  fileSystems."/mnt/SSD_1" =
+    { device = "/dev/disk/by-uuid/DEE09DFFE09DDDD9";
+      fsType = "ntfs3";
+    };
+
+  fileSystems."/mnt/SSD_2" =
+    { device = "/dev/disk/by-uuid/9cd77ca2-0630-4194-ae93-80a958a72a36";
+      fsType = "ext4";
+    };
+
+  fileSystems."/mnt/HDD_1" =
+    { device = "/dev/disk/by-uuid/0ED67E9BD67E82AF";
+      fsType = "ntfs3";
+    };
+
+  swapDevices = [ ];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
-  virtualisation.virtualbox.guest.enable = true;
+  hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
 }
