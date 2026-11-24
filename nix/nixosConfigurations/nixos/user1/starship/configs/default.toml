@@ -16,7 +16,8 @@ $directory\
 $git_branch\
 $git_commit\
 $git_state\
-$status
+$status\
+$shell
 ${custom.suffix_user}\
 ${custom.suffix_root}
 """
@@ -62,6 +63,15 @@ disabled = false
 format ="[ \\[$status\\]]($style)"
 success_style = "yellow"
 style = "red"
+
+[shell]
+disabled = true
+bash_indicator = 'bash'
+zsh_indicator = 'zsh'
+fish_indicator = 'fish'
+nu_indicator = 'nushell'
+format = '[  $indicator]($style)'
+style = 'green'
 
 [custom.suffix_user]
 when = "test $(id -u) -ne 0"
