@@ -4,7 +4,7 @@ let
     link = file: config.lib.file.mkOutOfStoreSymlink "${baseDir}/${file}";
 in
 {
-    services.emacs.enable = true;
+    services.emacs.enable = false;
     services.emacs.client.enable = true;
 
     programs.emacs = {
