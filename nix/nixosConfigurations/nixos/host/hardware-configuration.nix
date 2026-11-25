@@ -30,8 +30,8 @@
     };
 
   fileSystems."/mnt/NVME_1" =
-    { device = "/dev/disk/by-uuid/FE42ADAC42AD6A5B";
-      fsType = "ntfs3";
+    { device = "/dev/disk/by-uuid/4d6e4c5c-f41a-4ebb-8c40-ef8d14bb2454";
+      fsType = "ext4";
     };
 
   fileSystems."/mnt/SSD_1" =
