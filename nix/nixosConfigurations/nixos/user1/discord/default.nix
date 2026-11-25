@@ -8,4 +8,6 @@ in
 {
     programs.discord.enable = true;
     programs.discord.package = pkgs-unstable.discord;
+
+    home.file."${config.xdg.configHome}/discord/settings.json".force = true;
 }
