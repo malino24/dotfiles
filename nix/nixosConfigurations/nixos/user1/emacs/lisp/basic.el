@@ -1,6 +1,7 @@
 (load "config/configure-custom-file")
 (load "config/configure-package")
 (load "config/configure-preferences")
+(load "config/configure-tabs")
 
 (load "config/configure-c-mode")
 (load "config/configure-dired")

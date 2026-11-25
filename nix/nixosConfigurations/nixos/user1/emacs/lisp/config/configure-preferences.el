@@ -15,10 +15,8 @@
 
 ;; Preferences
 (setq auto-save-default nil)
-(setq-default indent-tabs-mode nil)
 (setq inhibit-splash-screen t)
 (setq make-backup-files nil)
-(setq-default tab-width 4)
 (setq use-short-answers t)
 (setq vc-follow-symlinks t)
 (setq visible-bell nil)
