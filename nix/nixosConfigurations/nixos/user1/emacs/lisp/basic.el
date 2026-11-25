@@ -9,6 +9,7 @@
 (load "config/configure-magit")
 (load "config/configure-move-text")
 (load "config/configure-multiple-cursors")
+(load "config/configure-nix-mode")
 (load "config/configure-recentf")
 (load "config/configure-smex")
 (load "config/configure-vterm")

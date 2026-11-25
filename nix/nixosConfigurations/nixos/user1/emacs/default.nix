@@ -20,6 +20,7 @@ in
             epkgs.move-text
             epkgs.multiple-cursors
             epkgs.nerd-icons-dired
+            epkgs.nix-mode
             epkgs.pdf-tools
             epkgs.smex
             epkgs.use-package
