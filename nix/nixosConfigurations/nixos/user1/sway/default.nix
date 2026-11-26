@@ -16,6 +16,7 @@ in
         slurp
         swayidle
         swaylock
+        wayscriber
         wl-clipboard
         wmenu
     ];
