@@ -2,7 +2,10 @@
 
 {
     programs.chromium.enable = true;
-    programs.chromium.package = pkgs.vivaldi;
+
+    programs.chromium.package = pkgs.vivaldi.override {
+        commandLineArgs = "--password-store=kwallet6";
+    };
 
     # TODO: delete tab switches to the right tab
     # TODO: switching tab switches in order
