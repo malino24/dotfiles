@@ -1,10 +1,5 @@
-{ inputs, config, pkgs, ... }:
-let
-    pkgs-unstable = import inputs.nixpkgs-unstable {
-        inherit (pkgs.stdenv.hostPlatform) system;
-        config.allowUnfree = true;
-    };
-in
+{ inputs, config, pkgs-unstable, ... }:
+
 {
     programs.discord.enable = true;
     programs.discord.package = pkgs-unstable.discord;
