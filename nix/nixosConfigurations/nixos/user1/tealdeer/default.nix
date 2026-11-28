@@ -1,5 +1,6 @@
 { config, pkgs, ... }:
 
 {
-    home.packages = [ pkgs.tealdeer ];
+    programs.tealdeer.enable = true;
+    programs.tealdeer.settings.updates.auto_update = true;
 }
