@@ -2,6 +2,8 @@
 
 {
     home.packages = with pkgs; [
+        universal-ctags
+
         # C/C++
         pkg-config
         ccache
