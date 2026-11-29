@@ -12,6 +12,11 @@ font-size = 18
 title = "Ghostty"
 maximize = true
 
+window-padding-x = 15
+window-padding-y = 0
+window-padding-balance = true
+window-padding-color = extend
+
 bell-features = no-title
 
 keybind = ctrl+backspace=text:\x1b[127;5u
