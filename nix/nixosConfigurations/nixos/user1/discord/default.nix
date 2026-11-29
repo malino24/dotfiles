@@ -2,7 +2,7 @@
 
 {
     programs.discord.enable = true;
-    programs.discord.package = pkgs.discord-unstable;
+    programs.discord.package = pkgs.unstable.discord;
 
     programs.discord.settings = {
         "MINIMIZE_TO_TRAY" = false;
