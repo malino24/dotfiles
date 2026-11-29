@@ -12,4 +12,6 @@ font-size = 18
 title = "Ghostty"
 maximize = true
 
+bell-features = no-title
+
 keybind = ctrl+backspace=text:\x1b[127;5u
