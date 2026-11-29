@@ -1,19 +1,20 @@
-{ nixpkgs, home-manager, system, pkgs-unstable, ... } @ inputs:
-
+{ nixpkgs, home-manager, ... } @ inputs:
+let
+    system = "x86_64-linux";
+in
 nixpkgs.lib.nixosSystem
 {
     inherit system;
-
-    specialArgs = { inherit inputs; inherit pkgs-unstable; };
+    specialArgs = { inherit inputs; };
 
     modules = [
         ./host
 
         home-manager.nixosModules.home-manager
         {
-            home-manager.useGlobalPkgs = true;
+            home-manager.useGlobalPkgs = false;
             home-manager.useUserPackages = true;
-            home-manager.extraSpecialArgs = { inherit inputs; inherit pkgs-unstable; };
+            home-manager.extraSpecialArgs = { inherit inputs; inherit system; };
 
             home-manager.users.user1 = ./user1;
         }

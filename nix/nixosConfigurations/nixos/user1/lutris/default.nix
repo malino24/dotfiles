@@ -1,8 +1,8 @@
-{ config, pkgs, pkgs-unstable, ... }:
+{ config, pkgs, ... }:
 
 {
-    home.packages = with pkgs-unstable; [
-        (lutris.override {
+    home.packages = with pkgs; [
+        (lutris-unstable.override {
             # List of additional system libraries
             extraLibraries = pkgs: [ ];
 

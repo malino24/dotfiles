@@ -1,4 +1,4 @@
-{ nixpkgs, home-manager, ... } @ inputs:
+{ ... } @ inputs:
 
 {
     nixos = import ./nixos inputs;

@@ -8,17 +8,9 @@
         home-manager.inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, ... } @ inputs:
-    let
-        system = "x86_64-linux";
-
-        pkgs-unstable = import nixpkgs-unstable {
-            inherit system;
-            config.allowUnfree = true; # falls nötig
-        };
-    in
+    outputs = { self, nixpkgs, home-manager, ... } @ inputs:
     {
-        nixosConfigurations = import ./nix/nixosConfigurations (inputs // { inherit system; inherit pkgs-unstable; });
+        nixosConfigurations = import ./nix/nixosConfigurations inputs;
         templates = import ./nix/templates { inherit (nixpkgs) lib; };
     };
 }
