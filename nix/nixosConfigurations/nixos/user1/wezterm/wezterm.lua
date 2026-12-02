@@ -7,7 +7,6 @@ config.font = wezterm.font("JetBrains Mono Nerd Font")
 config.font_size = 18
 config.enable_tab_bar = false
 -- config.skip_close_confirmation_for_processes_named = {}
-config.enable_kitty_keyboard = true
 
 wezterm.on("format-window-title", function(tab, pane, tabs, panes, config)
   return "WezTerm"
@@ -63,6 +62,12 @@ config.keys = {
             timeout_milliseconds = 500,
             one_shot = false,
         },
+    },
+
+    {
+        key = "Backspace",
+        mods = "CTRL",
+        action = wezterm.action.SendString("\x1b\x7f"), -- Alt+Backspace
     },
 }
 
