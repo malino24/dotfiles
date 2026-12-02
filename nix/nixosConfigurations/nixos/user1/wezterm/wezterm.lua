@@ -6,7 +6,7 @@ config.color_scheme = "Material Darker (base16)"
 config.font = wezterm.font("JetBrains Mono Nerd Font")
 config.font_size = 18
 config.enable_tab_bar = false
-config.skip_close_confirmation_for_processes_named = {}
+-- config.skip_close_confirmation_for_processes_named = {}
 config.enable_kitty_keyboard = true
 
 wezterm.on("format-window-title", function(tab, pane, tabs, panes, config)
