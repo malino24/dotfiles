@@ -1,9 +1,10 @@
 { config, pkgs, ... }:
 
 {
-    home.packages = [ pkgs._7zz ];
-
-    home.shellAliases = {
-        "7z" = "7zz";
-    };
+    home.packages = with pkgs; [
+        pkgs._7zz
+        (pkgs.writeShellScriptBin "7z" ''
+            exec ${pkgs._7zz}/bin/7zz "$@"
+        '')
+    ];
 }
