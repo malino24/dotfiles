@@ -8,6 +8,7 @@
 (load "config/configure-dired")
 (load "config/configure-envrc")
 (load "config/configure-ido")
+(load "config/configure-lua-mode")
 (load "config/configure-magit")
 (load "config/configure-move-text")
 (load "config/configure-multiple-cursors")

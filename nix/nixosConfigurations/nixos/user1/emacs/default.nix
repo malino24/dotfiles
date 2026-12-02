@@ -16,6 +16,7 @@ in
             epkgs.envrc
             epkgs."ido-completing-read+"
             epkgs.ido-vertical-mode
+            epkgs.lua-mode
             epkgs.magit
             epkgs.move-text
             epkgs.multiple-cursors
