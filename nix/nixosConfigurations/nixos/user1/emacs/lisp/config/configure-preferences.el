@@ -25,7 +25,10 @@
 
 ;; Theme
 (setq custom-safe-themes t)
-(load-theme 'base16-material-darker)
+
+(if (display-graphic-p)
+    (load-theme 'base16-material-darker))
+
 (set-face-attribute 'line-number nil :background nil)
 (set-fringe-mode 0)
 
