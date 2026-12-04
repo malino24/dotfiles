@@ -29,22 +29,22 @@
       fsType = "ext4";
     };
 
-  fileSystems."/mnt/NVME_1" =
+  fileSystems."/mnt/NVME-1" =
     { device = "/dev/disk/by-uuid/4d6e4c5c-f41a-4ebb-8c40-ef8d14bb2454";
       fsType = "ext4";
     };
 
-  fileSystems."/mnt/SSD_1" =
+  fileSystems."/mnt/SSD-1" =
     { device = "/dev/disk/by-uuid/DEE09DFFE09DDDD9";
       fsType = "ntfs3";
     };
 
-  fileSystems."/mnt/SSD_2" =
+  fileSystems."/mnt/SSD-2" =
     { device = "/dev/disk/by-uuid/9cd77ca2-0630-4194-ae93-80a958a72a36";
       fsType = "ext4";
     };
 
-  fileSystems."/mnt/HDD_1" =
+  fileSystems."/mnt/HDD-1" =
     { device = "/dev/disk/by-uuid/0ED67E9BD67E82AF";
       fsType = "ntfs3";
     };
