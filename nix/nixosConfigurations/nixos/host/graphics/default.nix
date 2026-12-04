@@ -9,6 +9,7 @@
     hardware.nvidia.modesetting.enable = true;
     hardware.nvidia.nvidiaSettings = true;
     hardware.nvidia.powerManagement.enable = false;
+    hardware.nvidia.forceFullCompositionPipeline = true;
 
     services.xserver.videoDrivers = [ "nvidia" ];
 
