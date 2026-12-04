@@ -6,7 +6,7 @@
 
     services.xserver.windowManager.i3.extraPackages = with pkgs; [
         dmenu
-	i3status
+        i3status
         i3lock
     ];
 }
