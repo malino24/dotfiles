@@ -16,17 +16,23 @@ in
             epkgs.envrc
             epkgs."ido-completing-read+"
             epkgs.ido-vertical-mode
+            epkgs.go-mode
+            epkgs.haskell-mode
             epkgs.lua-mode
             epkgs.magit
             epkgs.move-text
             epkgs.multiple-cursors
             epkgs.nerd-icons-dired
+            epkgs.nim-mode
             epkgs.nix-mode
             epkgs.pdf-tools
+            epkgs.rust-mode
             epkgs.smex
             epkgs.use-package
+            epkgs.tuareg # OCaml
             epkgs.vterm
             epkgs.which-key
+            epkgs.zig-mode
         ];
     };
 
