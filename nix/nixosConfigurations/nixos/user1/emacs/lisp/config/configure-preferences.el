@@ -22,15 +22,3 @@
 (setq visible-bell nil)
 (add-to-list 'default-frame-alist '(fullscreen . maximized))
 (setenv "MANROFFOPT" "-c")
-
-;; Theme
-(setq custom-safe-themes t)
-
-(if (display-graphic-p)
-    (load-theme 'base16-material-darker))
-
-(set-face-attribute 'line-number nil :background nil)
-(set-fringe-mode 0)
-
-;; Font
-(add-to-list 'default-frame-alist '(font . "JetBrainsMono Nerd Font-18"))
