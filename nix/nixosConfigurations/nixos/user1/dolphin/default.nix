@@ -1,5 +1,10 @@
 { config, pkgs, ... }:
 
 {
-    home.packages = [ pkgs.kdePackages.dolphin ];
+    home.packages = with pkgs; [
+        kdePackages.dolphin
+        kdePackages.breeze
+        kdePackages.breeze-icons
+        kdePackages.plasma-integration
+    ];
 }
