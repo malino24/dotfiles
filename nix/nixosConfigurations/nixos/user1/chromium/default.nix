@@ -16,7 +16,7 @@
 
     programs.chromium.extensions = [
         # https://chromewebstore.google.com/detail/lastpass-free-password-ma/hdokiejnpimakedhajhdlcegeplioahd
-        { id = "cjpalhdlnbpafiamejdnhcphjbkeiagm"; }
+        { id = "hdokiejnpimakedhajhdlcegeplioahd"; }
 
         # https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh
         { id = "eimadpbcbfnmbkopoojfekhnkhdbieeh"; }
