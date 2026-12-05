@@ -14,13 +14,6 @@
     # TODO: theme to dark
     # TODO: disallow mouse gestures
 
-    # TODO: search DuckDuckGo Yes AI
-    # TODO: search DuckDuckGo No AI
-    # TODO: search dict.cc
-    # TODO: search youtube.com
-    # TODO: search np / no / hmo (Nix Search)
-    # TODO: search ...
-
     programs.chromium.extensions = [
         # https://chromewebstore.google.com/detail/lastpass-free-password-ma/hdokiejnpimakedhajhdlcegeplioahd
         { id = "cjpalhdlnbpafiamejdnhcphjbkeiagm"; }
