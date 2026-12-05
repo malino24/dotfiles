@@ -1,5 +1,5 @@
 { config, pkgs, ... }:
 
 {
-    home.packages = [ pkgs.yq-go ];
+    home.packages = [ pkgs.yq ];
 }
