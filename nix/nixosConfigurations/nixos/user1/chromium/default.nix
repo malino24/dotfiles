@@ -20,5 +20,11 @@
 
         # https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh
         { id = "eimadpbcbfnmbkopoojfekhnkhdbieeh"; }
+
+        # https://chromewebstore.google.com/detail/ublock/epcnnfbjfcgphgdmggkamkmgojdagdnn
+        { id = "epcnnfbjfcgphgdmggkamkmgojdagdnn"; }
+
+        # https://chromewebstore.google.com/detail/betterttv/ajopnjidmegmdimjlfnijceegpefgped
+        { id = "ajopnjidmegmdimjlfnijceegpefgped"; }
     ];
 }
