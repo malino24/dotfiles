@@ -1,3 +1,4 @@
+
 { config, pkgs, lib, ... }:
 
 {
@@ -60,13 +61,6 @@
         # Python
         python3
         uv
-
-        # Rust
-        cargo
-        rustc
-        rustfmt
-        clippy
-        rust-analyzer
 
         # Zig
         zig
