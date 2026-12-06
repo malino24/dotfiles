@@ -18,6 +18,7 @@ in
             epkgs.ido-vertical-mode
             epkgs.go-mode
             epkgs.haskell-mode
+            epkgs.lsp-mode
             epkgs.lua-mode
             epkgs.magit
             epkgs.move-text
