@@ -18,7 +18,7 @@
                          space-before-tab
                          newline
                          indentation
-                         empty
+                         ;empty
                          space-after-tab
                          ;space-mark
                          tab-mark
