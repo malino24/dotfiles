@@ -5,6 +5,7 @@
 (load "config/configure-tabs")
 
 (load "config/configure-c-mode")
+(load "config/configure-c++-mode")
 (load "config/configure-compilation-mode")
 (load "config/configure-dired")
 (load "config/configure-duplicate-line")
