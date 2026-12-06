@@ -39,6 +39,10 @@ in
     };
 
     home.packages = with pkgs; [
+        # LSPs
+        llvmPackages.clang-tools
+
+        # Fonts
         nerd-fonts.jetbrains-mono
         nerd-fonts.caskaydia-cove
     ];
