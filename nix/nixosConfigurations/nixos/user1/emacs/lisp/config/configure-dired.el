@@ -5,3 +5,4 @@
 (setq dired-listing-switches "-alh")
 (setq dired-mouse-drag-files t)
 (put 'dired-find-alternate-file 'disabled nil)
+(setq dired-omit-files "\\`[.]?#\\|\\`.direnv\\'")
