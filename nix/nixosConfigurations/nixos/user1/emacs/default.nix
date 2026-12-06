@@ -13,6 +13,7 @@ in
 
         extraPackages = epkgs: [
             epkgs.base16-theme
+            epkgs.direnv
             epkgs.envrc
             epkgs."ido-completing-read+"
             epkgs.ido-vertical-mode
