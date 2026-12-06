@@ -5,18 +5,6 @@
     home.packages = with pkgs; [
         universal-ctags
 
-        # C/C++
-        pkg-config
-        ccache
-        (lib.hiPrio gcc)
-        (lib.lowPrio clang)
-        gdb
-        clang-tools
-        cmake
-        gnumake
-        meson
-        ninja
-
         # C#
         dotnet-sdk
         csharp-ls
