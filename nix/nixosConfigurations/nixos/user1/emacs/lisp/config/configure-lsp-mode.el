@@ -7,12 +7,13 @@
          (lsp-mode . lsp-enable-which-key-integration))
   :init (setq lsp-keymap-prefix "C-c l"))
 
-(setq lsp-completion-provider :none)
-(setq lsp-idle-delay 0.5)
-(setq lsp-headerline-breadcrumb-enable nil)
-(setq lsp-enable-snippet nil)
 (setq flymake-indicator-type nil)
 (setq lsp-auto-guess-root nil)
+(setq lsp-completion-provider :none)
+(setq lsp-enable-snippet nil)
+(setq lsp-headerline-breadcrumb-enable nil)
+(setq lsp-idle-delay 0.5)
+(setq lsp-signature-render-documentation nil)
 
 (with-eval-after-load 'lsp-mode
   (require 'lsp-clangd)
