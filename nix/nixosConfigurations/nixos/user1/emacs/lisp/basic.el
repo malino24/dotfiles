@@ -8,6 +8,7 @@
 (load "config/configure-c-mode")
 (load "config/configure-c++-mode")
 (load "config/configure-compilation-mode")
+(load "config/configure-company")
 (load "config/configure-dired")
 (load "config/configure-duplicate-line")
 ;(load "config/configure-direnv")
