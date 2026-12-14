@@ -5,6 +5,7 @@
 (load "config/configure-preferences")
 (load "config/configure-tabs")
 
+(load "config/configure-ansi-color")
 (load "config/configure-c-mode")
 (load "config/configure-c++-mode")
 (load "config/configure-compilation-mode")
