@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, pkgs, lib, ... }:
 
 {
     programs.sway.enable = true;
@@ -20,6 +20,14 @@
 
     xdg.portal.enable = true;
     xdg.portal.wlr.enable = true;
+
+    xdg.portal.wlr.settings.screencast = {
+        chooser_type = "simple";
+        chooser_cmd = "${lib.getExe' pkgs.wlr-utils "wlr-chooser"}";
+        # optional: nur Fenster anzeigen, 4x3-Raster
+        # chooser_cmd = "${lib.getExe' pkgs.wlr-utils "wlr-chooser"} --windows --grid 4x3";
+    };
+
     xdg.portal.extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
 
     xdg.portal.config.sway = {
@@ -27,4 +35,6 @@
         "org.freedesktop.impl.portal.ScreenCast" = [ "wlr" ];
         "org.freedesktop.impl.portal.Screenshot" = [ "wlr" ];
     };
+
+    environment.systemPackages = [ pkgs.wlr-utils ];
 }
