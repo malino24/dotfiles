@@ -18,6 +18,7 @@ in
         swaylock
         wayscriber
         wl-clipboard
+        wlr-utils
         wmenu
     ];
 }

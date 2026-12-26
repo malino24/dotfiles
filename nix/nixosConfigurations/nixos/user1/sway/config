@@ -81,7 +81,7 @@ bindsym $mod+p exec bash -c 'grim -g "$(slurp)" - | wl-copy --type image/png'
 
 bindsym Print exec sway-screenshot -m output -o ~/Pictures/Screenshots
 bindsym $mod+Print exec sway-screenshot -m window -o ~/Pictures/Screenshots
-bindsym $shift+Print exec sway-screenshot -m region -o ~/Pictures/Screenshots
+bindsym $shift+Print exec mkdir -p ~/Pictures/Screenshots && wlr-shot screenshot --select | tee ~/Pictures/Screenshots/$(date +%Y%m%d_%Hh%Mm%Ss)_wlr-shot.png | wl-copy --type image/png
 
 bindsym $control+Shift+3 exec wayscriber --active
 
