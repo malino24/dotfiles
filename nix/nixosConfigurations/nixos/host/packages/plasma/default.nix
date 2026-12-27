@@ -10,7 +10,7 @@
     # TODO: taskbar icon order (which are pinned and in which order)
 
     # Enable Plasma
-    services.desktopManager.plasma6.enable = true;
+    services.desktopManager.plasma6.enable = false;
 
     # Optionally enable xserver
     services.xserver.enable = true;
