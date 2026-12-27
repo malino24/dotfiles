@@ -15,8 +15,12 @@
     services.pipewire.pulse.enable = true;
 
     security.polkit.enable = true;
-    environment.systemPackages = [ pkgs.hyprpolkitagent ];
 
     xdg.portal.enable = true;
     xdg.portal.extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
+
+    environment.systemPackages = with pkgs; [
+        pkgs.hyprpolkitagent
+        pkgs.hyprlauncher
+    ];
 }
