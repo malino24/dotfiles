@@ -36,6 +36,4 @@
         "org.freedesktop.impl.portal.ScreenCast" = [ "wlr" ];
         "org.freedesktop.impl.portal.Screenshot" = [ "wlr" ];
     };
-
-    environment.systemPackages = [ pkgs.wlr-utils ];
 }
