@@ -11,9 +11,12 @@
 (setq lsp-auto-guess-root nil)
 (setq lsp-completion-provider :none)
 (setq lsp-enable-snippet nil)
+(setq lsp-enable-on-type-formatting nil)
 (setq lsp-headerline-breadcrumb-enable nil)
 (setq lsp-idle-delay 0.5)
 (setq lsp-signature-render-documentation nil)
+
+(setq lsp-signature-auto-activate nil)
 
 (with-eval-after-load 'lsp-mode
   (require 'lsp-clangd)
