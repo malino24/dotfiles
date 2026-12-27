@@ -32,8 +32,6 @@ exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 # DBus
 exec dbus-update-activation-environment --systemd --all
 
-# Notification Daemon
-exec mako
 
 ## Input configuration
 # Read `man 5 sway-input` for more information about this section.
