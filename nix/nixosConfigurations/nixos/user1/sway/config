@@ -23,15 +23,14 @@ focus_follows_mouse no
 
 ### Autostart
 
-# GNOME Keyring
-exec gnome-keyring-daemon --start --components=secrets,ssh,pkcs11
-
 # GNOME Polkikt
 exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 
 # DBus
 exec dbus-update-activation-environment --systemd --all
 
+# KWallet
+exec --no-startup-id /usr/lib/pam_kwallet_init
 
 ## Input configuration
 # Read `man 5 sway-input` for more information about this section.
