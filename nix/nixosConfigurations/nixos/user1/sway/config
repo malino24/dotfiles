@@ -23,8 +23,6 @@ focus_follows_mouse no
 
 ### Autostart
 
-# GNOME Polkikt
-exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 # wlr-overlayd
 exec --no-startup-id wlr-overlayd
 
