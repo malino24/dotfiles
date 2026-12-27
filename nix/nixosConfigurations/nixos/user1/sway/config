@@ -28,6 +28,8 @@ exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 
 # DBus
 exec dbus-update-activation-environment --systemd --all
+# wlr-overlayd
+exec --no-startup-id wlr-overlayd
 
 # KWallet
 exec --no-startup-id /usr/lib/pam_kwallet_init
@@ -66,6 +68,8 @@ bindsym $shift+Print exec mkdir -p ~/Pictures/Screenshots && wlr-shot screenshot
 bindsym $mod+Shift+S exec mkdir -p ~/Pictures/Screenshots && wlr-shot screenshot --select | tee ~/Pictures/Screenshots/$(date +%Y%m%d_%Hh%Mm%Ss)_wlr.png | wl-copy --type image/png
 
 bindsym $control+Shift+3 exec wayscriber --active
+
+bindsym $meta+Tab exec wlr-switcher
 
 # Drag floating windows by holding down $mod and left mouse button.
 # Resize them with right mouse button + $mod.
