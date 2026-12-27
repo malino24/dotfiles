@@ -5,8 +5,9 @@
     programs.sway.xwayland.enable = true;
     programs.sway.wrapperFeatures.base = true;
     programs.sway.wrapperFeatures.gtk = true;
-
     programs.sway.extraOptions = [ "--unsupported-gpu" ];
+
+    services.displayManager.defaultSession = "sway";
 
     security.rtkit.enable = true;
 
