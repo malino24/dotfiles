@@ -24,7 +24,8 @@
     xdg.portal.wlr.settings.screencast = {
         chooser_type = "simple";
         chooser_cmd = "${lib.getExe' pkgs.wlr-utils "wlr-chooser"}";
-        # optional: nur Fenster anzeigen, 4x3-Raster
+
+        # optional: only show windows, grid 4x3
         # chooser_cmd = "${lib.getExe' pkgs.wlr-utils "wlr-chooser"} --windows --grid 4x3";
     };
 
