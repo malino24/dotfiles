@@ -3,9 +3,21 @@ set $meta Alt
 set $shift Shift
 set $control Ctrl
 
-set $term ghostty
-set $files dolphin ~n
-set $menu wmenu-run -f "JetBrainsMono Nerd Font,16"
+# Shorthands for Terminal Emulator's
+set $alacritty alacritty
+set $ghostty ghostty
+set $kitty kitty
+
+# Shorthands for Application Launcher's
+set $wmenu wmenu-run -f "JetBrainsMono Nerd Font,16"
+
+# Shorthands for File Explorer's
+set $dolphin dolphin
+
+# Shorthands for common use cases
+set $term $ghostty
+set $files $dolphin
+set $menu $wmenu
 
 # You can get the names of your outputs by running: swaymsg -t get_outputs
 # Wallpaper in /usr/share/backgrounds/sway/
@@ -46,10 +58,12 @@ input type:pointer {
 
 ### Key bindings
 
-bindsym $mod+Return exec $term
 bindsym $mod+Shift+q kill
-bindsym $mod+d exec $menu
-bindsym $mod+e exec $files
+
+bindsym $mod+Return exec $term
+bindsym $mod+d      exec $menu
+bindsym $mod+e      exec $files
+
 bindsym $mod+Shift+r reload
 bindsym $mod+Shift+e exec swaynag -t warning -m 'You pressed the exit shortcut. Do you really want to exit sway? This will end your Wayland session.' -B 'Yes, exit sway' 'swaymsg exit'
 
