@@ -9,15 +9,29 @@ in
 
     home.packages = with pkgs; [
         brightnessctl
-        grim
-        pavucontrol
-        pamixer
-        slurp
+
+        # Wayland-specific
+        wl-clipboard
+
+        # wlroots-specific
+        wlr-utils
+
+        # Sway-specific
         swayidle
         swaylock
+
+        # Audio
+        pavucontrol
+        pamixer
+
+        # Screenshot
+        grim
+        slurp
+
+        # Screen annotation
         wayscriber
-        wl-clipboard
-        wlr-utils
+
+        # Application launcher
         wmenu
     ];
 }
