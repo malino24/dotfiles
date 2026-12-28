@@ -33,5 +33,9 @@ in
 
         # Application launcher
         wmenu
+        wofi
+        bemenu
+        fuzzel
+        raffi
     ];
 }
