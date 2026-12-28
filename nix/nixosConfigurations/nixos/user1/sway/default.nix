@@ -8,8 +8,6 @@ in
     xdg.configFile."wlr-utils/config.toml".source = link "wlr-utils.toml";
 
     home.packages = with pkgs; [
-        kdePackages.breeze
-
         brightnessctl
         grim
         pavucontrol
