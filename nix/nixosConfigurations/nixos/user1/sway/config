@@ -37,9 +37,6 @@ focus_follows_mouse no
 # wlr-overlayd
 exec --no-startup-id wlr-overlayd
 
-# KWallet
-exec --no-startup-id /usr/lib/pam_kwallet_init
-
 ## Input configuration
 # Read `man 5 sway-input` for more information about this section.
 
