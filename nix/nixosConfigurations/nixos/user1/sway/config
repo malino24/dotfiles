@@ -9,7 +9,7 @@ set $ghostty ghostty
 set $kitty kitty
 
 # Shorthands for Application Launcher's
-set $wmenu wmenu-run -f "JetBrainsMono Nerd Font,16"
+set $wmenu wmenu-run -i -f "JetBrainsMono Nerd Font,16"
 
 # Shorthands for File Explorer's
 set $dolphin dolphin
