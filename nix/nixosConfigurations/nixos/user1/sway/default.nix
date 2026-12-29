@@ -37,6 +37,5 @@ in
         raffi
         rofi
         wmenu
-        wofi
     ];
 }
