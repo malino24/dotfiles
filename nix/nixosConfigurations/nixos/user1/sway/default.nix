@@ -36,6 +36,8 @@ in
         fuzzel
         raffi
         rofi
+        vicinae
+        walker elephant
         wmenu
     ];
 }
