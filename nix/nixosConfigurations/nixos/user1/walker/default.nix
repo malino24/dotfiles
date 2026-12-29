@@ -5,7 +5,7 @@
 
     systemd.user.services.elephant = {
         Unit = {
-            Description = "Elephant (Backend für Walker)";
+            Description = "Elephant (backend for Walker)";
             PartOf = [ "graphical-session.target" ];
             After = [ "graphical-session.target" ];
         };
