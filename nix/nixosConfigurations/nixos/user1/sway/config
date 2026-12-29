@@ -23,7 +23,7 @@ set $bemenu bemenu-run bemenu-run \
 
 set $fuzzel fuzzel --font=JetBrainsMonoNerdFont:size=24
 
-set $rofi rofi -show run -font 'JetBrainsMonoNerdFont 24'
+set $rofi rofi -show run -font 'JetBrainsMonoNerdFont 18'
 
 # Shorthands for File Explorer's
 set $dolphin dolphin
