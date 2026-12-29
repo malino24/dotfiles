@@ -24,7 +24,7 @@ set $wmenu_drun j4-dmenu-desktop \
                         -N 222222 -n bbbbbb \
                         -M 005577 -m eeeeee \
                         -S 005577 -s eeeeee' \
-                --term-mode custom
+                --term-mode custom \
                 --term "ghostty -e {cmdline@}"
 
 set $bemenu bemenu-run bemenu-run \
@@ -41,6 +41,22 @@ set $fuzzel fuzzel --font=JetBrainsMonoNerdFont:size=24
 
 set $rofi_run  rofi -show run  -font 'JetBrainsMonoNerdFont 18'
 set $rofi_drun rofi -show drun -font 'JetBrainsMonoNerdFont 18'
+
+# Shorthands for Screenshot's
+set $screenshot_all_displays mkdir -p ~/Pictures/Screenshots && \
+                             wlr-shot screenshot --all | \
+                             tee ~/Pictures/Screenshots/$(date +%Y%m%d_%Hh%Mm%Ss)_wlr.png | \
+                             wl-copy --type image/png
+
+set $screenshot_active_window mkdir -p ~/Pictures/Screenshots && \
+                              wlr-shot screenshot --active-window | \
+                              tee ~/Pictures/Screenshots/$(date +%Y%m%d_%Hh%Mm%Ss)_wlr.png | \
+                              wl-copy --type image/png
+
+set $screenshot_region mkdir -p ~/Pictures/Screenshots && \
+                       wlr-shot screenshot --select | \
+                       tee ~/Pictures/Screenshots/$(date +%Y%m%d_%Hh%Mm%Ss)_wlr.png | \
+                       wl-copy --type image/png
 
 # Shorthands for File Explorer's
 set $dolphin dolphin
@@ -92,27 +108,16 @@ bindsym $mod+d      exec $menu
 bindsym $mod+e      exec $files
 
 bindsym $mod+Shift+r reload
-bindsym $mod+Shift+e exec swaynag -t warning -m 'You pressed the exit shortcut. Do you really want to exit sway? This will end your Wayland session.' -B 'Yes, exit sway' 'swaymsg exit'
+bindsym $mod+Shift+e exec swaynag \
+                          -t warning \
+                          -m 'You pressed the exit shortcut. Do you really want to exit sway?' \
+                          -B 'Yes, exit sway' \
+                          'swaymsg exit'
 
-bindsym Print exec mkdir -p ~/Pictures/Screenshots && \
-                   wlr-shot screenshot --all | \
-                   tee ~/Pictures/Screenshots/$(date +%Y%m%d_%Hh%Mm%Ss)_wlr.png | \
-                   wl-copy --type image/png
-
-bindsym $meta+Print exec mkdir -p ~/Pictures/Screenshots && \
-                         wlr-shot screenshot --active-window | \
-                         tee ~/Pictures/Screenshots/$(date +%Y%m%d_%Hh%Mm%Ss)_wlr.png | \
-                         wl-copy --type image/png
-
-bindsym $shift+Print exec mkdir -p ~/Pictures/Screenshots && \
-                          wlr-shot screenshot --select | \
-                          tee ~/Pictures/Screenshots/$(date +%Y%m%d_%Hh%Mm%Ss)_wlr.png | \
-                          wl-copy --type image/png
-
-bindsym $mod+Shift+S exec mkdir -p ~/Pictures/Screenshots && \
-                          wlr-shot screenshot --select | \
-                          tee ~/Pictures/Screenshots/$(date +%Y%m%d_%Hh%Mm%Ss)_wlr.png | \
-                          wl-copy --type image/png
+bindsym Print        exec $screenshot_all_displays
+bindsym $meta+Print  exec $screenshot_active_window
+bindsym $shift+Print exec $screenshot_region
+bindsym $mod+Shift+S exec $screenshot_region
 
 bindsym $control+Shift+3 exec wayscriber --active
 
