@@ -32,10 +32,11 @@ in
         wayscriber
 
         # Application launcher
-        wmenu
-        wofi
         bemenu
         fuzzel
         raffi
+        rofi
+        wmenu
+        wofi
     ];
 }
