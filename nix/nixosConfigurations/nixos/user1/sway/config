@@ -16,12 +16,16 @@ set $wmenu_run wmenu-run \
                -M 005577 -m eeeeee \
                -S 005577 -s eeeeee
 
-set $wmenu_drun j4-dmenu-desktop --dmenu 'wmenu \
-                                         -i \
-                                         -f "JetBrainsMono Nerd Font,16" \
-                                         -N 222222 -n bbbbbb \
-                                         -M 005577 -m eeeeee \
-                                         -S 005577 -s eeeeee'
+set $wmenu_drun j4-dmenu-desktop \
+                --no-generic \
+                --dmenu 'wmenu \
+                        -i \
+                        -f "JetBrainsMono Nerd Font,16" \
+                        -N 222222 -n bbbbbb \
+                        -M 005577 -m eeeeee \
+                        -S 005577 -s eeeeee' \
+                --term-mode custom
+                --term "ghostty -e {cmdline@}"
 
 set $bemenu bemenu-run bemenu-run \
                        -p '' \
