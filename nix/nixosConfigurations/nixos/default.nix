@@ -10,8 +10,6 @@ nixpkgs.lib.nixosSystem
     modules = [
         ./host
 
-        inputs.nix-index-database.nixosModules.nix-index
-
         home-manager.nixosModules.home-manager
         {
             home-manager.useGlobalPkgs = false;
