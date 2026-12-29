@@ -11,6 +11,18 @@ set $kitty kitty
 # Shorthands for Application Launcher's
 set $wmenu wmenu-run -i -f "JetBrainsMono Nerd Font,16" -N 222222 -n bbbbbb -M 005577 -m eeeeee -S 005577 -s eeeeee
 
+set $bemenu bemenu-run bemenu-run \
+                       -p '' \
+                       --fn "JetBrainsMono Nerd Font 16" \
+                       --hp 15 \
+                       --nb '#222222' --nf '#bbbbbb' \
+                       --ab '#222222' --af '#bbbbbb' \
+                       --tb '#005577' --tf '#eeeeee' \
+                       --fb '#222222' --ff '#bbbbbb' \
+                       --hb '#005577' --hf '#eeeeee'
+
+set $fuzzel fuzzel --font=JetBrainsMonoNerdFont:size=24
+
 # Shorthands for File Explorer's
 set $dolphin dolphin
 
