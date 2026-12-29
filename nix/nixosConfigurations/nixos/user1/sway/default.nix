@@ -34,6 +34,7 @@ in
         # Application launcher
         bemenu
         fuzzel
+        j4-dmenu-desktop
         raffi
         rofi
         tofi
