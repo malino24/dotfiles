@@ -11,5 +11,6 @@
         description = "user1";
         extraGroups = [ "networkmanager" "wheel" "steamusers" ];
         packages = with pkgs; [];
+        shell = pkgs.fish;
     };
 }
