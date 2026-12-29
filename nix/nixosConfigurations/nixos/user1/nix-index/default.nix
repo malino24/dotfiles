@@ -1,5 +1,7 @@
-{ config, pkgs, ... }:
+{ inputs, config, pkgs, ... }:
 
 {
-    home.packages = [ pkgs.nix-index ];
+    home.packages = [
+        inputs.nix-index.packages.${pkgs.stdenv.hostPlatform.system}.default
+    ];
 }

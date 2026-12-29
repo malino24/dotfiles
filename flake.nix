@@ -6,6 +6,8 @@
         nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
         home-manager.url = "github:nix-community/home-manager/release-26.11";
         home-manager.inputs.nixpkgs.follows = "nixpkgs";
+        nix-index.url = "github:NixOS/nix-index";
+        nix-index.inputs.nixpkgs.follows = "nixpkgs";
     };
 
     outputs = { self, nixpkgs, home-manager, ... } @ inputs:
