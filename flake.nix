@@ -8,6 +8,8 @@
         home-manager.inputs.nixpkgs.follows = "nixpkgs";
         nix-index.url = "github:NixOS/nix-index";
         nix-index.inputs.nixpkgs.follows = "nixpkgs";
+        aniworld-cli.url = "github:dxmoc/aniworld-cli";
+        aniworld-cli.inputs.nixpkgs.follows = "nixpkgs";
     };
 
     outputs = { self, nixpkgs, home-manager, ... } @ inputs:

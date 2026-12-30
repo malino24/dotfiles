@@ -1,5 +1,25 @@
 {
   "nodes": {
+    "aniworld-cli": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796987228,
+        "narHash": "sha256-d1vpDAErULV/Mq1l4V2MudWWwUIj1lLfwoGVeZSDRyA=",
+        "owner": "dxmoc",
+        "repo": "aniworld-cli",
+        "rev": "30418b0c5a71be53b35fff81bc08f1b37724b3aa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "dxmoc",
+        "repo": "aniworld-cli",
+        "type": "github"
+      }
+    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -92,6 +112,7 @@
     },
     "root": {
       "inputs": {
+        "aniworld-cli": "aniworld-cli",
         "home-manager": "home-manager",
         "nix-index": "nix-index",
         "nixpkgs": "nixpkgs",
