@@ -37,7 +37,7 @@ set $bemenu bemenu-run bemenu-run \
                        --fb '#222222' --ff '#bbbbbb' \
                        --hb '#005577' --hf '#eeeeee'
 
-set $fuzzel fuzzel --font=JetBrainsMonoNerdFont:size=24
+set $fuzzel_drun fuzzel --font=JetBrainsMonoNerdFont:size=24
 
 set $rofi_run  rofi -show run  -font 'JetBrainsMonoNerdFont 18'
 set $rofi_drun rofi -show drun -font 'JetBrainsMonoNerdFont 18'
