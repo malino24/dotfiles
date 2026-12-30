@@ -120,8 +120,8 @@ bindsym $shift+Print exec $screenshot_region
 bindsym $mod+Shift+S exec $screenshot_region
 
 bindsym $control+Shift+3 exec wayscriber --active
-
 bindsym $meta+Tab exec wlr-switcher
+bindsym $mod+Plus exec wlr-peek loupe
 
 # Drag floating windows by holding down $mod and left mouse button.
 # Resize them with right mouse button + $mod.
