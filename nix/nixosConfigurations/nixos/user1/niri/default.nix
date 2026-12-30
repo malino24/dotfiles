@@ -5,4 +5,6 @@ let
 in
 {
     xdg.configFile."niri/config.kdl".source = link "config.kdl";
+
+    home.packages = [ pkgs.xwayland-satellite ];
 }
