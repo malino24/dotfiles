@@ -20,6 +20,26 @@
         "type": "github"
       }
     },
+    "driftwm": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798612466,
+        "narHash": "sha256-fW1ol/wyOiPEsWBfc7h3P/4VHWf/vFiZ5fUm+Uq0YyM=",
+        "owner": "malbiruk",
+        "repo": "driftwm",
+        "rev": "d33e10e5e67dcd880721308f9aefeff2fb6ff7dd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "malbiruk",
+        "repo": "driftwm",
+        "type": "github"
+      }
+    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -113,6 +133,7 @@
     "root": {
       "inputs": {
         "aniworld-cli": "aniworld-cli",
+        "driftwm": "driftwm",
         "home-manager": "home-manager",
         "nix-index": "nix-index",
         "nixpkgs": "nixpkgs",

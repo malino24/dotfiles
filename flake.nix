@@ -10,6 +10,8 @@
         nix-index.inputs.nixpkgs.follows = "nixpkgs";
         aniworld-cli.url = "github:dxmoc/aniworld-cli";
         aniworld-cli.inputs.nixpkgs.follows = "nixpkgs";
+        driftwm.url = "github:malbiruk/driftwm";
+        driftwm.inputs.nixpkgs.follows = "nixpkgs";
     };
 
     outputs = { self, nixpkgs, home-manager, ... } @ inputs:
