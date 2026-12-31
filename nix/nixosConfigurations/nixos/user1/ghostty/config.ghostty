@@ -17,4 +17,7 @@ window-padding-color = extend
 
 bell-features = no-title
 
+window-decoration = client
+gtk-titlebar = true
+
 keybind = ctrl+backspace=text:\x1b[127;5u
