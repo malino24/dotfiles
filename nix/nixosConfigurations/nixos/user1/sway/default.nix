@@ -18,7 +18,7 @@ in
 
         # Sway-specific
         swayidle
-        swaylock
+        swaylock-effects
 
         # Audio
         pavucontrol
