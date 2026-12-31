@@ -3,6 +3,29 @@ set $meta Alt
 set $shift Shift
 set $control Ctrl
 
+# Shorthands for Sway messages
+set $exit swaynag \
+          -t warning \
+          -m 'You pressed the exit shortcut. Do you really want to exit sway?' \
+          -B 'Yes, exit sway' \
+          'swaymsg exit'
+
+set $lock swaylock \
+          --screenshots \
+          --clock \
+          --indicator \
+          --indicator-radius 100 \
+          --indicator-thickness 7 \
+          --effect-blur 7x5 \
+          --effect-vignette 0.5:0.5 \
+          --ring-color bb00cc \
+          --key-hl-color 880033 \
+          --line-color 00000000 \
+          --inside-color 00000088 \
+          --separator-color 00000000 \
+          --grace 0 \
+          --fade-in 0.0
+
 # Shorthands for Terminal Emulator's
 set $alacritty alacritty
 set $ghostty ghostty
@@ -108,20 +131,18 @@ bindsym $mod+d      exec $menu
 bindsym $mod+e      exec $files
 
 bindsym $mod+Shift+r reload
-bindsym $mod+Shift+e exec swaynag \
-                          -t warning \
-                          -m 'You pressed the exit shortcut. Do you really want to exit sway?' \
-                          -B 'Yes, exit sway' \
-                          'swaymsg exit'
+bindsym $mod+Shift+e exec $exit
+bindsym $mod+L       exec $lock
 
-bindsym Print        exec $screenshot_all_displays
-bindsym $meta+Print  exec $screenshot_active_window
-bindsym $shift+Print exec $screenshot_region
-bindsym $mod+Shift+S exec $screenshot_region
+bindsym Print            exec $screenshot_all_displays
+bindsym $meta+Print      exec $screenshot_active_window
+bindsym $shift+Print     exec $screenshot_region
+bindsym $mod+Shift+S     exec $screenshot_region
 
 bindsym $control+Shift+3 exec wayscriber --active
-bindsym $meta+Tab exec wlr-switcher
-bindsym $mod+Plus exec wlr-peek loupe
+bindsym $meta+Tab        exec wlr-switcher
+bindsym $mod+Plus        exec wlr-peek loupe
+
 
 # Drag floating windows by holding down $mod and left mouse button.
 # Resize them with right mouse button + $mod.
